@@ -98,16 +98,17 @@ The project consists of four main tables:
 - Investigate cancelled and no-show bookings to identify opportunities to reduce lost booking value.
 - Develop targeted marketing strategies based on guest segments, nationalities, and booking behavior.
 
-## Project Files
 
-| File | Description |
-|---|---|
-| `Database.sql` | SQL database script |
-| `Dashboard.pbix` | Interactive Power BI dashboard |
-| `Project_Documentation.docx` | Detailed project documentation |
-| `Business_Insight.docx` | Business insights and recommendations |
-| `Dashboard_Visuals/` | Dashboard screenshots |
+## Project Resources & Downloads
 
-## Conclusion
+Access the project files and supporting materials:
+
+| Resource | Description | Link |
+|---|---|---|
+| Power BI Dashboard | Interactive hotel performance dashboard | [View / Download Dashboard](Dashboard.pbix) |
+| Project Documentation | Detailed project workflow, data cleaning, KPIs, and analysis methodology | [View Project Documentation](Project_Documentation.docx) |
+| Business Insights & Recommendations | Key findings, business implications, and recommendations | [View Business Insights](Business_Insight.docx) |
+| SQL Database | SQL database script used in the project | [View SQL Script](Database.sql) |
+| Dashboard Visuals | Screenshots of all dashboard pages | [View Dashboard Screenshots](Dashboard_Visuals/) |
 
 This project demonstrates how SQL and Power BI can be used to analyze hotel operations, monitor business performance, identify revenue opportunities, and translate data into meaningful insights for management decision-making.
